@@ -1,0 +1,28 @@
+[
+  {
+    "id": "myth",
+    "since": "2026-12-11",
+    "name": {"ko": "명화 속 그리스 로마 신화 (명화속신화)", "en": "Myths in Masterpieces", "ja": "名画の中の神話 ギリシャ・ローマ"},
+    "stored": {
+      "ko": "읽은 이야기, 퀴즈·퍼즐 기록, 앱 설정, 「광고 없이 보기」 구매 여부",
+      "en": "reading progress, quiz and puzzle records, app settings, and whether “Ad-free reading” was purchased",
+      "ja": "読んだ物語、クイズ・パズルの記録、アプリの設定、「広告なしで読む」の購入状態"
+    },
+    "ads": {
+      "ko": "Google AdMob — 맞춤 광고가 아닌 광고만 요청",
+      "en": "Google AdMob — non-personalized ads only",
+      "ja": "Google AdMob — パーソナライズされていない広告のみをリクエスト"
+    },
+    "purchase": {
+      "ko": "「광고 없이 보기」(한 번 결제)",
+      "en": "“Ad-free reading” (one-time purchase)",
+      "ja": "「広告なしで読む」（買い切り）"
+    },
+    "report": {
+      "ko": "「이상한 곳 알리기」, 문의 메일",
+      "en": "“Report an issue”, support email",
+      "ja": "「誤りや違和感を知らせる」、お問い合わせメール"
+    },
+    "other": {"ko": "없음", "en": "None", "ja": "なし"}
+  }
+]
