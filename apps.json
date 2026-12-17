@@ -28,7 +28,7 @@
   {
     "id": "bible",
     "since": "2026-12-15",
-    "name": {"ko": "명화 속 성경 (명화속성경)", "en": "The Bible in Great Paintings", "ja": "名画の中の聖書"},
+    "name": {"ko": "명화 속 성경 (명화속성경)", "en": "The Bible in Masterpieces", "ja": "名画の中の聖書"},
     "stored": {
       "ko": "읽은 이야기, 퀴즈·퍼즐·시대 순서 맞추기 기록, 앱 설정, 「광고 없이 보기」 구매 여부",
       "en": "reading progress, quiz, puzzle and timeline game records, app settings, and whether “Ad-free reading” was purchased",
