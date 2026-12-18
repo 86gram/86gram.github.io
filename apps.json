@@ -54,5 +54,31 @@
       "en": "None",
       "ja": "なし"
     }
+  },
+  {
+    "id": "psychology",
+    "since": "2026-12-18",
+    "name": {"ko": "심리질문카드", "en": "Psych Cards", "ja": "心理テストカード"},
+    "stored": {
+      "ko": "본 카드, 모은 카드, 그림 심리 테스트 결과, 게임에 넣은 참가자 이름, 앱 설정, 「광고 없이 보기」 구매 여부",
+      "en": "cards you have seen, saved cards, picture test results, player names entered for games, app settings, and whether “Remove ads” was purchased",
+      "ja": "見たカード、保存したカード、絵の心理テストの結果、ゲームで入力した参加者の名前、アプリの設定、「広告なしで使う」の購入状態"
+    },
+    "ads": {
+      "ko": "Google AdMob — 맞춤 광고가 아닌 광고만 요청",
+      "en": "Google AdMob — non-personalized ads only",
+      "ja": "Google AdMob — パーソナライズされていない広告のみをリクエスト"
+    },
+    "purchase": {
+      "ko": "「광고 없이 보기」(한 번 결제)",
+      "en": "“Remove ads” (one-time purchase)",
+      "ja": "「広告なしで使う」（買い切り）"
+    },
+    "report": {
+      "ko": "「이상한 곳 알리기」, 문의 메일",
+      "en": "“Report a problem”, support email",
+      "ja": "「おかしな点を知らせる」、お問い合わせメール"
+    },
+    "other": {"ko": "없음", "en": "None", "ja": "なし"}
   }
 ]
