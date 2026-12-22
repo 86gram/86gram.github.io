@@ -94,5 +94,19 @@
     "purchase": {"ko": "「광고 없이 보기」(한 번 결제)", "en": "“Remove ads” (one-time purchase)", "ja": "「広告なしで使う」（買い切り）"},
     "report": {"ko": "「이상한 곳 알리기」, 문의 메일", "en": "“Report a problem”, support email", "ja": "「誤りを報告」、お問い合わせメール"},
     "other": {"ko": "없음", "en": "None", "ja": "なし"}
+  },
+  {
+    "id": "samguk",
+    "since": "2026-12-22",
+    "name": {"ko": "삼국지 고사성어", "en": "故事成語で読む三国志 / 삼국지 고사성어 (Korean and Japanese only)", "ja": "故事成語で読む三国志"},
+    "stored": {
+      "ko": "읽은 이야기와 마지막으로 읽은 이야기, 책갈피, 퀴즈·놀이 최고 점수와 틀린 문제, 알림 시각과 앱 설정, 「광고 없이 보기」 구매 여부",
+      "en": "episodes you have read and the last one read, bookmarks, best quiz and game scores and wrong answers, reminder time and app settings, and whether “Remove ads” was purchased",
+      "ja": "読んだ話と最後に読んだ話、しおり、クイズ・遊びの最高点と間違えた問題、通知の時刻とアプリの設定、「広告なしで使う」の購入状態"
+    },
+    "ads": {"ko": "Google AdMob — 맞춤 광고가 아닌 광고만 요청", "en": "Google AdMob — non-personalized ads only", "ja": "Google AdMob — パーソナライズされていない広告のみをリクエスト"},
+    "purchase": {"ko": "「광고 없이 보기」(한 번 결제)", "en": "“Remove ads” (one-time purchase)", "ja": "「広告なしで使う」（買い切り）"},
+    "report": {"ko": "「이상한 곳 알리기」, 문의 메일", "en": "“Report a problem”, support email", "ja": "「誤りを報告」、お問い合わせメール"},
+    "other": {"ko": "없음", "en": "None", "ja": "なし"}
   }
 ]
