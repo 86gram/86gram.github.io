@@ -80,5 +80,19 @@
       "ja": "「おかしな点を知らせる」、お問い合わせメール"
     },
     "other": {"ko": "없음", "en": "None", "ja": "なし"}
+  },
+  {
+    "id": "idiom",
+    "since": "2026-12-22",
+    "name": {"ko": "유래있는 고사성어 (App Store: 유래로 읽는 고사성어)", "en": "由来でわかる故事成語 / 유래있는 고사성어 (Korean and Japanese only)", "ja": "由来でわかる故事成語"},
+    "stored": {
+      "ko": "읽은 고사성어, 외웠어요·헷갈려요 표시, 퀴즈·놀이 기록과 틀린 문제, 알림 시각과 앱 설정, 「광고 없이 보기」 구매 여부",
+      "en": "idioms you have read, “memorized” and “not sure” marks, quiz and game records including wrong answers, reminder time and app settings, and whether “Remove ads” was purchased",
+      "ja": "読んだ故事成語、「覚えた」「あやふや」の印、クイズ・遊びの記録と間違えた問題、通知の時刻とアプリの設定、「広告なしで使う」の購入状態"
+    },
+    "ads": {"ko": "Google AdMob — 맞춤 광고가 아닌 광고만 요청", "en": "Google AdMob — non-personalized ads only", "ja": "Google AdMob — パーソナライズされていない広告のみをリクエスト"},
+    "purchase": {"ko": "「광고 없이 보기」(한 번 결제)", "en": "“Remove ads” (one-time purchase)", "ja": "「広告なしで使う」（買い切り）"},
+    "report": {"ko": "「이상한 곳 알리기」, 문의 메일", "en": "“Report a problem”, support email", "ja": "「誤りを報告」、お問い合わせメール"},
+    "other": {"ko": "없음", "en": "None", "ja": "なし"}
   }
 ]
