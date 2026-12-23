@@ -108,5 +108,15 @@
     "purchase": {"ko": "「광고 없이 보기」(한 번 결제)", "en": "“Remove ads” (one-time purchase)", "ja": "「広告なしで使う」（買い切り）"},
     "report": {"ko": "「이상한 곳 알리기」, 문의 메일", "en": "“Report a problem”, support email", "ja": "「誤りを報告」、お問い合わせメール"},
     "other": {"ko": "없음", "en": "None", "ja": "なし"}
+  },
+  {
+    "id": "talmud",
+    "since": "2026-12-23",
+    "name": {"ko": "탈무드 - 멈추고 생각하는 이야기", "en": "Talmud Stories: Pause & Think", "ja": "タルムード物語 立ち止まって考える"},
+    "stored": {"ko": "읽은 이야기와 마지막으로 읽은 이야기, 물음에 고른 답, 책갈피, 알림 시각과 앱 설정, 「광고 없이 보기」 구매 여부", "en": "stories you have read and the last one read, answers you chose, bookmarks, reminder time and app settings, and whether “Ad-free reading” was purchased", "ja": "読んだ物語と最後に読んだ物語、問いに選んだ答え、しおり、通知の時刻とアプリの設定、「広告なしで読む」の購入状態"},
+    "ads": {"ko": "Google AdMob — 맞춤 광고가 아닌 광고만 요청", "en": "Google AdMob — non-personalized ads only", "ja": "Google AdMob — パーソナライズされていない広告のみをリクエスト"},
+    "purchase": {"ko": "「광고 없이 보기」(한 번 결제)", "en": "“Ad-free reading” (one-time purchase)", "ja": "「広告なしで読む」（買い切り）"},
+    "report": {"ko": "「이상한 곳 알리기」, 문의 메일", "en": "“Report an issue”, support email", "ja": "「誤りや違和感を知らせる」、お問い合わせメール"},
+    "other": {"ko": "없음", "en": "None", "ja": "なし"}
   }
 ]
